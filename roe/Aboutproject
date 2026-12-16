@@ -1,0 +1,637 @@
+manideep_cyber@Prasadsuji:~$ ls
+se-engagement  theHarvester
+manideep_cyber@Prasadsuji:~$ cd se-engagement/
+manideep_cyber@Prasadsuji:~/se-engagement$ ls
+analysis  campaign  evidence  infra  osint  pretexts  report  roe  vishing
+manideep_cyber@Prasadsuji:~/se-engagement$ cd ..
+manideep_cyber@Prasadsuji:~$ sudo docker images
+[sudo: authenticate] Password:
+                                                                                                               i Info →   U  In Use
+IMAGE                    ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest       1e4c05b897a7       25.9kB         9.49kB
+meridian-target:latest   eb2f93c2b924        102MB         28.8MB    U
+manideep_cyber@Prasadsuji:~$ sudo docker ps -a
+CONTAINER ID   IMAGE                    COMMAND                  CREATED        STATUS                    PORTS     NAMES
+cee9f77ee673   meridian-target:latest   "/docker-entrypoint.…"   12 hours ago   Exited (0) 10 hours ago             meridian-target
+manideep_cyber@Prasadsuji:~$ ls
+se-engagement  theHarvester
+manideep_cyber@Prasadsuji:~$ cd se-engagement/
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -la ~/se-engagement
+total 44
+drwxr-xr-x 11 manideep_cyber manideep_cyber 4096 Dec  2 19:48 .
+drwxr-x---  7 manideep_cyber manideep_cyber 4096 Dec  2 19:48 ..
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 analysis
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 campaign
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 evidence
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 infra
+drwxr-xr-x  3 manideep_cyber manideep_cyber 4096 Dec  2 19:59 osint
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 pretexts
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 report
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 roe
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 vishing
+manideep_cyber@Prasadsuji:~/se-engagement$ cat roe
+cat: roe: Is a directory
+manideep_cyber@Prasadsuji:~/se-engagement$ cd roe
+manideep_cyber@Prasadsuji:~/se-engagement/roe$ ls
+manideep_cyber@Prasadsuji:~/se-engagement/roe$ cd ..
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -la ~/se-engagement/roe
+total 8
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 .
+drwxr-xr-x 11 manideep_cyber manideep_cyber 4096 Dec  2 19:48 ..
+manideep_cyber@Prasadsuji:~/se-engagement$ cat .
+cat: .: Is a directory
+manideep_cyber@Prasadsuji:~/se-engagement$ cd .
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -la
+total 44
+drwxr-xr-x 11 manideep_cyber manideep_cyber 4096 Dec  2 19:48 .
+drwxr-x---  7 manideep_cyber manideep_cyber 4096 Dec  2 19:48 ..
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 analysis
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 campaign
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 evidence
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 infra
+drwxr-xr-x  3 manideep_cyber manideep_cyber 4096 Dec  2 19:59 osint
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 pretexts
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 report
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 roe
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 vishing
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -la ~/se-engagement
+total 44
+drwxr-xr-x 11 manideep_cyber manideep_cyber 4096 Dec  2 19:48 .
+drwxr-x---  7 manideep_cyber manideep_cyber 4096 Dec  2 19:48 ..
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 analysis
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 campaign
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 evidence
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 infra
+drwxr-xr-x  3 manideep_cyber manideep_cyber 4096 Dec  2 19:59 osint
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 pretexts
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 report
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 roe
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 vishing
+manideep_cyber@Prasadsuji:~/se-engagement$ opened have 9 files
+Command 'opened' not found, did you mean:
+  command 'opener' from deb node-opener (1.5.2+~1.4.3-1)
+  command 'open3d' from deb python3-open3d (0.19.0-5build4)
+Try: sudo apt install <deb name>
+
+manideep_cyber@Prasadsuji:~/se-engagement$
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -ld ~/se-engagement/ .venv
+ls: cannot access '.venv': No such file or directory
+drwxr-xr-x 11 manideep_cyber manideep_cyber 4096 Dec  2 19:48 /home/manideep_cyber/se-engagement/
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -ld ~/se-engagement/.venv
+ls: cannot access '/home/manideep_cyber/se-engagement/.venv': No such file or directory
+manideep_cyber@Prasadsuji:~/se-engagement$ cd ~/se-engagement && python3 -m venv .venv
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -ld ~/se-engagement/.venv
+drwxr-xr-x 5 manideep_cyber manideep_cyber 4096 Dec  3 06:43 /home/manideep_cyber/se-engagement/.venv
+manideep_cyber@Prasadsuji:~/se-engagement$ cat .venv
+cat: .venv: Is a directory
+manideep_cyber@Prasadsuji:~/se-engagement$ cd /home/manideep_cyber/se-engagement/
+manideep_cyber@Prasadsuji:~/se-engagement$ ls
+analysis  campaign  evidence  infra  osint  pretexts  report  roe  vishing
+manideep_cyber@Prasadsuji:~/se-engagement$ ls -la
+total 48
+drwxr-xr-x 12 manideep_cyber manideep_cyber 4096 Dec  3 06:43 .
+drwxr-x---  7 manideep_cyber manideep_cyber 4096 Dec  2 19:48 ..
+drwxr-xr-x  5 manideep_cyber manideep_cyber 4096 Dec  3 06:43 .venv
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 analysis
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 campaign
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 evidence
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 infra
+drwxr-xr-x  3 manideep_cyber manideep_cyber 4096 Dec  2 19:59 osint
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 pretexts
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 report
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 roe
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 vishing
+manideep_cyber@Prasadsuji:~/se-engagement$ cat .venv
+cat: .venv: Is a directory
+manideep_cyber@Prasadsuji:~/se-engagement$ cd .venv
+manideep_cyber@Prasadsuji:~/se-engagement/.venv$ ls
+bin  include  lib  lib64  pyvenv.cfg
+manideep_cyber@Prasadsuji:~/se-engagement/.venv$ cat pyvenv.cfg
+home = /usr/bin
+include-system-site-packages = false
+version = 3.14.4
+executable = /usr/bin/python3.14
+command = /usr/bin/python3 -m venv /home/manideep_cyber/se-engagement/.venv
+manideep_cyber@Prasadsuji:~/se-engagement/.venv$ cd ..
+manideep_cyber@Prasadsuji:~/se-engagement$ source ~/se-engagement/.venv/bin/activate
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ pip install requests beautifulsoup4 pandas matplotlib
+Collecting requests
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting beautifulsoup4
+  Using cached beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting pandas
+  Downloading pandas-3.1.2-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.11.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (80 kB)
+Collecting charset_normalizer<4,>=2 (from requests)
+  Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests)
+  Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4)
+  Using cached soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+Collecting typing-extensions>=4.0.0 (from beautifulsoup4)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting numpy>=2.3.3 (from pandas)
+i  Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+nCollecting python-dateutil>=2.9.0 (from pandas)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+sCollecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.4.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib)
+  Downloading fonttools-4.69.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.5.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting packaging>=20.0 (from matplotlib)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=9 (from matplotlib)
+  Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=3 (from matplotlib)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting tzdata (from python-dateutil>=2.9.0->pandas)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Using cached idna-3.20-py3-none-any.whl (69 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Using cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+Downloading pandas-3.1.2-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 4.5 MB/s eta 0:00:00
+Downloading matplotlib-3.11.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (11.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 3.9 MB/s eta 0:00:00
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading contourpy-1.4.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 3.4 MB/s eta 0:00:00
+Downloading kiwisolver-1.5.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 1.8 MB/s eta 0:00:00
+Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 184.1 kB/s eta 0:00:00
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 229.6 kB/s eta 0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached soupsieve-4.1.4-py3-none-any.whl (62 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: urllib3, tzdata, typing-extensions, soupsieve, pyparsing, pillow, packaging, numpy, kiwisolver, idna, fonttools, cycler, charset_normalizer, certifi, requests, python-dateutil, contourpy, beautifulsoup4, pandas, matplotlib
+Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 idna-3.20 kiwisolver-1.5.1 matplotlib-3.11.2 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pillow-13.0.0 pyparsing-3.3.3 python-dateutil-4.0.0 requests-2.34.2 soupsieve-4.1.4 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ pip freeze > tooling-pip-freeze.txt
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls
+analysis  evidence  osint     report  tooling-pip-freeze.txt
+campaign  infra     pretexts  roe     vishing
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ cat tooling-pip-freeze.txt
+beautifulsoup4==4.15.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+idna==3.20
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+requests==2.34.2
+soupsieve==4.1.4
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls -l ~/se-engagement/TOOLING.md
+ls: cannot access '/home/manideep_cyber/se-engagement/TOOLING.md': No such file or directory
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ echo "===== DOCKER ====="
+sudo docker --version
+sudo docker compose version
+
+echo "===== GIT ====="
+git --version
+
+echo "===== PYTHON AND PIP ====="
+python3 --version
+pip --version
+
+echo "===== CURL ====="
+curl --version | head -1
+
+echo "===== DIG ====="
+dig -v
+
+echo "===== EXIFTOOL ====="
+exiftool -ver
+
+echo "===== THEHARVESTER ====="
+theHarvester --version
+
+echo "===== GRAPHVIZ ====="
+dot -V
+===== DOCKER =====
+[sudo: authenticate] Password:
+Docker version 29.10.1, build c48360f
+Docker Compose version v5.8.1
+===== GIT =====
+git version 2.53.0
+===== PYTHON AND PIP =====
+Python 3.14.4
+pip 25.1.1 from /home/manideep_cyber/se-engagement/.venv/lib/python3.14/site-packages/pip (python 3.14)
+===== CURL =====
+curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10
+===== DIG =====
+DiG 9.20.24-1ubuntu0.5-Ubuntu
+===== EXIFTOOL =====
+13.50
+===== THEHARVESTER =====
+*******************************************************************
+*  _   _                                            _             *
+* | |_| |__   ___    /\  /\__ _ _ ____   _____  ___| |_ ___ _ __  *
+* | __|  _ \ / _ \  / /_/ / _` | '__\ \ / / _ \/ __| __/ _ \ '__| *
+* | |_| | | |  __/ / __  / (_| | |   \ V /  __/\__ \ ||  __/ |    *
+*  \__|_| |_|\___| \/ /_/ \__,_|_|    \_/ \___||___/\__\___|_|    *
+*                                                                 *
+* theHarvester 5.0.0                                              *
+* Coded by Christian Martorella                                   *
+* Edge-Security Research                                          *
+* cmartorella@edge-security.com                                   *
+*                                                                 *
+*******************************************************************
+usage: theHarvester [-h] -d DOMAIN [-l LIMIT] [-S START] [-j SOURCE_WORKERS] [-p]
+                    [--no-hosts] [-s] [--routeviews] [--screenshot DIR] [-t]
+                    [-r [DNS_RESOLVE]] [--dns-resolvers IPS_OR_FILE] [-n] [-c]
+                    [--dns-recursive-depth DNS_RECURSIVE_DEPTH]
+                    [--dns-recursive-query-limit DNS_RECURSIVE_QUERY_LIMIT]
+                    [--dns-recursive-runtime-seconds DNS_RECURSIVE_RUNTIME_SECONDS]
+                    [-f NAME] [-w WORDLIST] [-a] [--vhost]
+                    [--vhost-endpoint VHOST_ENDPOINT]
+                    [--vhost-candidate HOSTNAME]
+                    [--vhost-request-limit VHOST_REQUEST_LIMIT]
+                    [--vhost-runtime-seconds VHOST_RUNTIME_SECONDS]
+                    [--vhost-timeout-seconds VHOST_TIMEOUT_SECONDS]
+                    [--vhost-concurrency VHOST_CONCURRENCY] [--vhost-insecure]
+                    [-q] [-v] [-b SOURCE]
+theHarvester: error: the following arguments are required: -d/--domain
+===== GRAPHVIZ =====
+dot - graphviz version 14.1.2 (0)
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls
+analysis  evidence  osint     report  tooling-pip-freeze.txt
+campaign  infra     pretexts  roe     vishing
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls -la
+total 52
+drwxr-xr-x 12 manideep_cyber manideep_cyber 4096 Dec  3 06:51 .
+drwxr-x---  7 manideep_cyber manideep_cyber 4096 Dec  2 19:48 ..
+drwxr-xr-x  6 manideep_cyber manideep_cyber 4096 Dec  3 06:49 .venv
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 analysis
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 campaign
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 evidence
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 infra
+drwxr-xr-x  3 manideep_cyber manideep_cyber 4096 Dec  2 19:59 osint
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 pretexts
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 report
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 roe
+-rw-r--r--  1 manideep_cyber manideep_cyber  355 Dec  3 06:51 tooling-pip-freeze.txt
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 vishing
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ nano ~/
+.bash_history  .cache/        .motd_shown    se-engagement/
+.bash_logout   .config/       .profile       theHarvester/
+.bashrc        .local/        .zshrc
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ nano ~/se-engagement/TOOLING.md
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls
+TOOLING.md  campaign  infra  pretexts  roe                     vishing
+analysis    evidence  osint  report    tooling-pip-freeze.txt
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ cat TOOLING.md
+# Meridian Outfitters — Workstation Tooling
+
+## Operating Environment
+- OS: Ubuntu 26.04 (WSL)
+- Python environment: `.venv`
+- Python version: 3.14.4
+
+## Docker
+- Docker Engine: 29.10.1
+- Docker Compose: v5.8.1
+
+## Analysis Toolchain
+
+| Tool | Verified Version |
+|---|---|
+| Git | 2.53.0 |
+| Python | 3.14.4 |
+| pip | 25.1.1 |
+| curl | 8.18.0 |
+| dig | 9.20.24-1ubuntu0.5-Ubuntu |
+| ExifTool | 13.50 |
+| theHarvester | 5.0.0 |
+| Graphviz | 14.1.2 |
+
+## Python Libraries
+
+Package versions recorded in `tooling-pip-freeze.txt`.
+
+Required libraries:
+- requests: 2.34.2
+- beautifulsoup4: 4.15.0
+- pandas: 3.1.2
+- matplotlib: 3.11.2
+
+## Docker Images
+
+| Image | Status |
+|---|---|
+| meridian-target:latest | Present |
+| mailhog/mailhog:latest | Pending verification |
+| gophish/gophish:v0.12.1 | Pending verification |
+
+## Verification Notes
+- Tool versions were collected from the local Ubuntu terminal.
+- Python virtual environment was created and activated.
+- Python package inventory was saved in `tooling-pip-freeze.txt`.
+- MailHog and GoPhish images have not yet been verified.
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker images
+                                                               i Info →   U  In Use
+IMAGE                    ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest       1e4c05b897a7       25.9kB         9.49kB
+meridian-target:latest   eb2f93c2b924        102MB         28.8MB    U
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker images inspect meridian-target:latest
+docker: 'docker images' requires at most 1 argument
+
+Usage:  docker images [OPTIONS] [REPOSITORY[:TAG]]
+
+Run 'docker images --help' for more information
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker image inspect meridian-target:latest
+[
+    {
+        "Id": "sha256:eb2f93c2b9244ddabee9030ff99e7a1fdcf305962bf1b7ca035d690acfb8ca1b",
+        "RepoTags": [
+            "meridian-target:latest"
+        ],
+        "RepoDigests": [
+            "meridian-target@sha256:eb2f93c2b9244ddabee9030ff99e7a1fdcf305962bf1b7ca035d690acfb8ca1b"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-02T18:54:00.154413086Z",
+        "Config": {
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.31.10",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.2"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "WorkingDir": "/",
+            "Labels": {
+                "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+            },
+            "StopSignal": "SIGQUIT",
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "wget -qO- http://127.0.0.1/ >/dev/null || exit 1"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 3000000000
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 102400190,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:7b509fab0a065fedb23ce05f7e13da17d618cd87a43369709320acc99fab18d5",
+                "sha256:a9768a6be580eaee2aa274da0a8e713daf457138340a9e92c0cfd8e41951c982",
+                "sha256:03364f0306f99a8ce28c4b94edf74344ff27b8f56cec777cfd436d1d7019df1a",
+                "sha256:a0105343f02a013c3ba962fdf135e12060e0a6f64f1e723dc83cb5bb26671bd8",
+                "sha256:2077182dcb7653e28c1eef497ca1dc0d0bd9929ed505ee51b7bd5bf0f3b43e84",
+                "sha256:c08b37398206f1fc11859751b4eb455d4139944037d2520c39f23afa93075810",
+                "sha256:1a8a878700dfcf8e5d1908e2dee000304bf5ea2e8b8561a052f8cd62af3b81ed",
+                "sha256:05844b8650f8b1a8d75d5117c4c739a09340bd3396e8863a5aebc55d657441e5",
+                "sha256:343d6517c9735f37d50021ce4acbc3d36838b107db81a97aa29063812a1f65f4"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-02T19:00:44.798702007Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:eb2f93c2b9244ddabee9030ff99e7a1fdcf305962bf1b7ca035d690acfb8ca1b",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "sswswlb7e7ku1nessyzzzgwde",
+                    "CreatedAt": "2026-12-02T19:00:44.814154683Z"
+                }
+            ]
+        }
+    }
+]
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls
+TOOLING.md  campaign  infra  pretexts  roe                     vishing
+analysis    evidence  osint  report    tooling-pip-freeze.txt
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ cd ..
+(.venv) manideep_cyber@Prasadsuji:~$ ls
+se-engagement  theHarvester
+(.venv) manideep_cyber@Prasadsuji:~$ sudo docker images
+                                                               i Info →   U  In Use
+IMAGE                    ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest       1e4c05b897a7       25.9kB         9.49kB
+meridian-target:latest   eb2f93c2b924        102MB         28.8MB    U
+(.venv) manideep_cyber@Prasadsuji:~$ sudo docker images inspect hello-world:latest
+docker: 'docker images' requires at most 1 argument
+
+Usage:  docker images [OPTIONS] [REPOSITORY[:TAG]]
+
+Run 'docker images --help' for more information
+(.venv) manideep_cyber@Prasadsuji:~$ sudo docker images inspect hello-world:latest
+docker: 'docker images' requires at most 1 argument
+
+Usage:  docker images [OPTIONS] [REPOSITORY[:TAG]]
+
+Run 'docker images --help' for more information
+(.venv) manideep_cyber@Prasadsuji:~$ sudo docker image inspect hello-world:latest
+[
+    {
+        "Id": "sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+        "RepoTags": [
+            "hello-world:latest"
+        ],
+        "RepoDigests": [
+            "hello-world@sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-03-23T21:33:59.562202219Z",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "/hello"
+            ],
+            "WorkingDir": "/"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 20399,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:897b3f2a7c1bc2f3d02432f7892fe31c6272c521ad4d70257df624504a3238b4"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-02T07:47:09.603671464Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+            "size": 11062
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/library/hello-world"
+                }
+            ]
+        }
+    }
+]
+(.venv) manideep_cyber@Prasadsuji:~$ ls
+se-engagement  theHarvester
+(.venv) manideep_cyber@Prasadsuji:~$ cd ~/se-engagement
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls
+TOOLING.md  campaign  infra  pretexts  roe                     vishing
+analysis    evidence  osint  report    tooling-pip-freeze.txt
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ cd ..
+(.venv) manideep_cyber@Prasadsuji:~$ ls
+se-engagement  theHarvester
+(.venv) manideep_cyber@Prasadsuji:~$ cd se-engagement/
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls
+TOOLING.md  campaign  infra  pretexts  roe                     vishing
+analysis    evidence  osint  report    tooling-pip-freeze.txt
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker pull mailhog/mailhog:latest
+latest: Pulling from mailhog/mailhog
+ed8968b2872e: Pull complete
+df20fa9351a1: Pull complete
+f17c8f1adafb: Pull complete
+a92cc7c5fd73: Pull complete
+03954754c53a: Pull complete
+368ee3bc1dbb: Pull complete
+60493946972a: Pull complete
+Digest: sha256:8d76a3d4ffa32a3661311944007a415332c4bb855657f4f6c57996405c009bea
+Status: Downloaded newer image for mailhog/mailhog:latest
+docker.io/mailhog/mailhog:latest
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker images
+                                                               i Info →   U  In Use
+IMAGE                    ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest       1e4c05b897a7       25.9kB         9.49kB
+mailhog/mailhog:latest   8d76a3d4ffa3        572MB          146MB
+meridian-target:latest   eb2f93c2b924        102MB         28.8MB    U
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker pull mailhog/mailhog:latest
+latest: Pulling from mailhog/mailhog
+Digest: sha256:8d76a3d4ffa32a3661311944007a415332c4bb855657f4f6c57996405c009bea
+Status: Image is up to date for mailhog/mailhog:latest
+docker.io/mailhog/mailhog:latest
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker images
+                                                               i Info →   U  In Use
+IMAGE                    ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest       1e4c05b897a7       25.9kB         9.49kB
+mailhog/mailhog:latest   8d76a3d4ffa3        572MB          146MB
+meridian-target:latest   eb2f93c2b924        102MB         28.8MB    U
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker pull gophish/gophish:v0.12.1
+Error response from daemon: failed to resolve reference "docker.io/gophish/gophish:v0.12.1": docker.io/gophish/gophish:v0.12.1: not found
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker pull gophish/gophish:0.12.1
+0.12.1: Pulling from gophish/gophish
+18cc2c83d236: Pull complete
+9c1c7fddaa28: Pull complete
+5c19b0653338: Pull complete
+3419724bd041: Pull complete
+f9c9016947a3: Pull complete
+bebe5f0afc23: Pull complete
+4d4da809ca80: Pull complete
+9d5fdb4e832e: Pull complete
+fad9b3eec3d3: Pull complete
+3aae0f125b3c: Pull complete
+78ca9f27a9a0: Pull complete
+Digest: sha256:8a57cd171999dcd1fa33f346d6898440913ae14be114ffc850cc678354672d29
+Status: Downloaded newer image for gophish/gophish:0.12.1
+docker.io/gophish/gophish:0.12.1
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ sudo docker images
+                                                               i Info →   U  In Use
+IMAGE                    ID             DISK USAGE   CONTENT SIZE   EXTRA
+gophish/gophish:0.12.1   8a57cd171999        377MB          133MB
+hello-world:latest       1e4c05b897a7       25.9kB         9.49kB
+mailhog/mailhog:latest   8d76a3d4ffa3        572MB          146MB
+meridian-target:latest   eb2f93c2b924        102MB         28.8MB    U
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls -l ~/se-engagement/TOOLING.md ~/se-engagement/tooling-pip-freeze.txt
+-rw-r--r-- 1 manideep_cyber manideep_cyber 1081 Dec  3 07:02 /home/manideep_cyber/se-engagement/TOOLING.md
+-rw-r--r-- 1 manideep_cyber manideep_cyber  355 Dec  3 06:51 /home/manideep_cyber/se-engagement/tooling-pip-freeze.txt
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ cat tooling-pip-freeze.txt
+beautifulsoup4==4.15.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+idna==3.20
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+requests==2.34.2
+soupsieve==4.1.4
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ ls -la
+total 56
+drwxr-xr-x 12 manideep_cyber manideep_cyber 4096 Dec  3 07:02 .
+drwxr-x---  7 manideep_cyber manideep_cyber 4096 Dec  2 19:48 ..
+drwxr-xr-x  6 manideep_cyber manideep_cyber 4096 Dec  3 06:49 .venv
+-rw-r--r--  1 manideep_cyber manideep_cyber 1081 Dec  3 07:02 TOOLING.md
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 analysis
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 campaign
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 evidence
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 infra
+drwxr-xr-x  3 manideep_cyber manideep_cyber 4096 Dec  2 19:59 osint
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 pretexts
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 report
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 roe
+-rw-r--r--  1 manideep_cyber manideep_cyber  355 Dec  3 06:51 tooling-pip-freeze.txt
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 vishing
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement$ cd roe
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement/roe$ ls
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement/roe$ ls -la
+total 8
+drwxr-xr-x  2 manideep_cyber manideep_cyber 4096 Dec  2 19:48 .
+drwxr-xr-x 12 manideep_cyber manideep_cyber 4096 Dec  3 07:02 ..
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement/roe$ nano roe
+
+(.venv) manideep_cyber@Prasadsuji:~/se-engagement/roe$

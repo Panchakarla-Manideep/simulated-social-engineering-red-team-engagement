@@ -1,0 +1,6 @@
+id,status,ip,latitude,longitude,send_date,reported,modified_date,email,first_name,last_name,position
+15K1l1o,Email Sent,,0,0,2026-12-08T12:08:25.552975792Z,false,2026-12-08T12:08:25.552975792Z,dana.brooks@target.se-lab.test,"Dana ",Brooks,Sales
+xcHtWIn,Clicked Link,172.20.0.1,0,0,2026-12-08T12:08:25.56880012Z,false,2026-12-08T12:10:53.872902348Z,kwame.osei@target.se-lab.test,"Kwame ",Osei,Software Engineer
+L3OXk0c,Email Sent,,0,0,2026-12-08T12:08:25.579992852Z,false,2026-12-08T12:08:25.579992852Z,lena.fisher@target.se-lab.test,Lena,Fisher,HR Manager
+n8EucD6,Clicked Link,172.20.0.1,0,0,2026-12-08T12:08:25.593777092Z,false,2026-12-08T12:10:43.168874187Z,omar.reyes@target.se-lab.test,Omar,Reyes,IT Administrator
+qPW0FAN,Email Sent,,0,0,2026-12-08T12:08:25.606511774Z,false,2026-12-08T12:08:25.606511774Z,priya.nair@target.se-lab.test,Priya,Nair,Finance Lead

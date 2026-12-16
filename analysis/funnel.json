@@ -1,0 +1,27 @@
+{
+  "A_finance": {
+    "targets": 60,
+    "opened": 51,
+    "open_%": 85.0,
+    "clicked": 25,
+    "click_%": 41.7,
+    "submitted": 9,
+    "submit_%": 15.0,
+    "susceptibility_gap_%": 26.7
+  },
+  "B_gitlab": {
+    "targets": 60,
+    "opened": 40,
+    "open_%": 66.7,
+    "clicked": 18,
+    "click_%": 30.0,
+    "submitted": 6,
+    "submit_%": 10.0,
+    "susceptibility_gap_%": 20.0
+  },
+  "ab_test": {
+    "z_score": 0.83,
+    "significant_at_5_percent": false,
+    "interpretation": "not significant"
+  }
+}

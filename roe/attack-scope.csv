@@ -1,0 +1,6 @@
+Objective,Tactic,ATT&CK_ID,Technique_Name,Lab_Method
+Gather target host information,Reconnaissance (TA0043),T1592,Gather Victim Host Information,curl of localhost target headers and pages
+Discover exposed web paths,Reconnaissance (TA0043),T1595,Active Scanning,Authorized localhost robots.txt and sitemap discovery
+Document campaign infrastructure,Resource Development (TA0042),T1583,Acquire Infrastructure,Document local GoPhish and MailHog infrastructure; mapping requires tutor validation
+Simulate phishing-link delivery,Initial Access (TA0001),T1566.002,Spearphishing Link,Day 6 localhost GoPhish campaign simulation
+Design voice-phishing scenario,Reconnaissance (TA0043),T1598.004,Spearphishing Voice,Day 9 vishing playbook design only; no calls

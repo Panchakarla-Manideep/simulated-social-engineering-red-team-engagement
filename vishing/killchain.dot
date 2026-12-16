@@ -1,0 +1,27 @@
+digraph Meridian_Project_Workflow {
+    rankdir=LR;
+    labelloc="t";
+    label="Meridian Security Lab - Day 9 Project Workflow\nSafe, local-only simulation";
+    fontsize=18;
+    node [shape=box, style="rounded,filled", fillcolor="lightblue",
+          fontname="Arial", fontsize=10, margin="0.16,0.10"];
+    edge [fontname="Arial", fontsize=9, arrowsize=0.8];
+
+    S1 [label="1. RECONNAISSANCE\nHeaders, robots.txt, sitemap\nPDF and metadata review\nWorkflow stage - no ATT&CK ID"];
+    S2 [label="2. DOSSIER BUILD\nSynthetic personas and\nrelevant identity findings\nT1589.003 - Employee Names"];
+    S3 [label="3. PII MINIMIZATION\nRedact or tokenize sensitive\nreferences in working notes\nOperational safeguard"];
+    S4 [label="4. PRETEXT DESIGN\nCreate awareness scenarios\nanchored to lab findings\nDesign activity - no ID assigned"];
+    S5 [label="5. LOCAL ASSET PREPARATION\nGoPhish templates, local pages\nand MailHog email sink\nLocal lab workflow"];
+    S6 [label="6. CONTROLLED EMAIL SIMULATION\nAuthorized lab campaign\nwith synthetic recipients\nT1566.002 - Spearphishing Link"];
+    S7 [label="7. LANDING-PAGE VALIDATION\nLocal page and event checks\nCredential capture DISABLED\nNo passwords or tokens collected"];
+    S8 [label="8. ANALYTICS AND REVIEW\nSeparate observed events from\nsynthetic modeled data\nStatistical analysis and limitations"];
+    S9 [label="9. VISHING FOLLOW-UP DESIGN\nTabletop playbook and call flow\nNo calls placed\nT1598.004 - Spearphishing Voice\nDesign-only mapping"];
+    S10 [label="10. TRAINING DELIVERABLE\nEvidence, findings, limitations\nand executive report\nProject objective"];
+
+    S1 -> S2 -> S3 -> S4 -> S5 -> S6 -> S7 -> S8 -> S9 -> S10;
+
+    S3 [fillcolor="lightyellow"];
+    S7 [fillcolor="lightyellow"];
+    S9 [fillcolor="lightyellow"];
+    S10 [fillcolor="lightgreen"];
+}

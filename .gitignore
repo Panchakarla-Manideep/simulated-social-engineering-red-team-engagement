@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+dossier/dossier-raw.md
+dossier/redaction-key.csv

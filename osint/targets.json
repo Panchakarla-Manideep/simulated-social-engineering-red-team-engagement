@@ -1,0 +1,53 @@
+{
+  "source": "http://127.0.0.1:8081/team.html",
+  "naming_convention": "first.last@target.se-lab.test",
+  "targets": [
+    {
+      "name": "Priya Nair",
+      "role": "Finance Lead",
+      "email": "priya.nair@target.se-lab.test",
+      "responsibilities": "Reports to CFO. Approves vendor invoice changes.",
+      "email_type": "individual",
+      "status": "current"
+    },
+    {
+      "name": "Omar Reyes",
+      "role": "IT Administrator",
+      "email": "omar.reyes@target.se-lab.test",
+      "responsibilities": "Owns Okta admin console, VPN gateway.",
+      "email_type": "individual",
+      "status": "current"
+    },
+    {
+      "name": "Lena Fisher",
+      "role": "HR Manager",
+      "email": "lena.fisher@target.se-lab.test",
+      "responsibilities": "Handles onboarding, benefits enrollment.",
+      "email_type": "individual",
+      "status": "current"
+    },
+    {
+      "name": "Kwame Osei",
+      "role": "Software Engineer",
+      "email": "kwame.osei@target.se-lab.test",
+      "responsibilities": "Maintains the customer-facing API.",
+      "email_type": "individual",
+      "status": "current"
+    },
+    {
+      "name": "Dana Brooks",
+      "role": "Sales",
+      "email": "dana.brooks@target.se-lab.test",
+      "responsibilities": "West-coast accounts, direct-to-consumer.",
+      "email_type": "individual",
+      "status": "current"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Rohan Vance",
+      "email": "rohan.vance@target.se-lab.test",
+      "reason": "Page explicitly identifies this contact as former and no longer monitored"
+    }
+  ]
+}
