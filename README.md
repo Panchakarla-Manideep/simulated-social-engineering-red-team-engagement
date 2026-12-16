@@ -179,4 +179,6 @@ Two simulated phishing lures (`N = 60` targets each) were evaluated via GoPhish 
 
 ## Vishing Kill Chain (Day 9)
 
-[vishing/killchain.png]
+- [View Vishing Kill Chain Diagram (killchain.png)](vishing/killchain.png)
+
+[[vishing/killchain.png]](vishing/killchain.png)
