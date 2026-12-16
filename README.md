@@ -52,9 +52,9 @@ cat attack-scope.csv
 docker ps
 ss -tlnp | grep -E '8081|8025|1025|3333|8080'
 ```
-- **Target Web App:** `[http://127.0.0.1:8081](http://127.0.0.1:8081)`
-- **MailHog Web UI / SMTP:** `[http://127.0.0.1:8025](http://127.0.0.1:8025)` / `127.0.0.1:1025`
-- **GoPhish Admin / Phish Listener:** `[https://127.0.0.1:3333](https://127.0.0.1:3333)` / `[http://127.0.0.1:8080](http://127.0.0.1:8080)`
+- **Target Web App:** `http://127.0.0.1:8081`
+- **MailHog Web UI / SMTP:** `http://127.0.0.1:8025` / `127.0.0.1:1025`
+- **GoPhish Admin / Phish Listener:** `https://127.0.0.1:3333` / `http://127.0.0.1:8080`
 </details>
 
 <details>
@@ -62,9 +62,9 @@ ss -tlnp | grep -E '8081|8025|1025|3333|8080'
 
 1. **HTTP Headers, `robots.txt`, & `sitemap.xml` Discovery:**
 ```bash
-curl -i [http://127.0.0.1:8081/](http://127.0.0.1:8081/) > recon/headers.txt
-curl -s [http://127.0.0.1:8081/robots.txt](http://127.0.0.1:8081/robots.txt)
-curl -s [http://127.0.0.1:8081/sitemap.xml](http://127.0.0.1:8081/sitemap.xml)
+curl -i http://127.0.0.1:8081/ > recon/headers.txt
+curl -s http://127.0.0.1:8081/robots.txt
+curl -s http://127.0.0.1:8081/sitemap.xml
 ```
 
 2. **Document Metadata & Passive Baseline:**
@@ -109,7 +109,7 @@ cat selection.md
 <details>
 <summary><strong>Days 6–7 — GoPhish Campaign Setup, Execution & Export</strong> (<code>campaign/</code>)</summary>
 
-1. **Configure GoPhish (via `[https://127.0.0.1:3333](https://127.0.0.1:3333)`):**
+1. **Configure GoPhish (via `https://127.0.0.1:3333`):**
    - **Sending Profile:** `mailhog:1025` (internal `phish-net` SMTP)
    - **Campaign A:** Finance / Vendor Invoice (`N = 60`)
    - **Campaign B:** DevOps / GitLab Advisory (`N = 60`)
