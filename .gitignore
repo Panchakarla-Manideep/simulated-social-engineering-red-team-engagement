@@ -3,5 +3,12 @@ __pycache__/
 *.pyc
 .DS_Store
 *.tmp
-dossier/dossier-raw.md
-dossier/redaction-key.csv
+roe/
+recon/
+dossier/
+pretext/
+campaign/
+analytics/
+vishing/playbook.md
+vishing/call-flow.md
+vishing/killchain.dot
